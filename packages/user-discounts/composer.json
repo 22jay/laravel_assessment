@@ -1,0 +1,19 @@
+{
+  "name": "assessment/user-discounts",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "UserDiscounts\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.1"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "UserDiscounts\\UserDiscountsServiceProvider"
+      ]
+    }
+  }
+}
